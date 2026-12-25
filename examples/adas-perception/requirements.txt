@@ -8,7 +8,7 @@ ultralytics==8.0.220  # YOLO v8
 # Computer Vision
 opencv-python==4.8.1.78
 opencv-contrib-python==4.8.1.78
-Pillow==10.1.0
+Pillow==13.0.0
 
 # Point Cloud Processing
 open3d==0.18.0
