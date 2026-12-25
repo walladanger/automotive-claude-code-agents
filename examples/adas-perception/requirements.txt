@@ -1,7 +1,7 @@
 # ADAS Perception Pipeline Dependencies
 
 # Deep Learning Frameworks
-torch==2.1.0
+torch==2.13.0
 torchvision==0.16.0
 ultralytics==8.0.220  # YOLO v8
 
